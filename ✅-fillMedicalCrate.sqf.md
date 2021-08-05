@@ -1,3 +1,5 @@
+[Link to file](https://github.com/Tac-Net/Arma-3/blob/main/Scripts/General/fillMedicalCrate.sqf)
+
 This command is to be written in the `init` line of the object.
 ```sqf
 [this] execVM "scripts\fillMedicalCrate.sqf";
