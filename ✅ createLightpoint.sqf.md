@@ -6,7 +6,7 @@ You need an [HTML Color Picker](https://www.w3schools.com/colors/colors_picker.a
 # Usage
 A lightpoint is spawned at the position of another object.
 
-Dieser Befehl ist in die `init.sqf` oder die gewünschte `*.sqf` zu schreiben.
+This command is to be written into `init.sqf` or the desired `*.sqf`.
 ```sqf
 { null = [examplePosition, 1, [255, 255, 255], [255,255,255], true] execVM "scripts\createLightpoint.sqf" } remoteExec ["call", -2];
 ```
