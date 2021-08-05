@@ -3,7 +3,7 @@
 ## [Scripts](Scripts)
 * [General](General)
   * [⛔ Add ACE Arsenal](%E2%9B%94-Add-ACE-Arsenal)
-  * [⛔ Add ACE Spectate](%E2%9B%94-Spectate)
+  * [⛔ Add ACE Spectate](%E2%9B%94-Add-ACE-Spectate)
   * [⛔ Add Door Breach](%E2%9B%94-Add-Door-Breach)
   * [✅ fillMedicalCrate.sqf](%E2%9C%85-fillMedicalCrate.sqf)
 * [Lights](Lights)
