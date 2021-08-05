@@ -1,3 +1,4 @@
+![TacNet Logo](https://www.tactical-network.de/smf/gallery/1_09_01_14_9_48_52.png)
 # Welcome to the TacNet Arma 3 Wiki!
 # [Scripts](https://github.com/Tac-Net/Arma-3/wiki/Scripts)
 * [General](https://github.com/Tac-Net/Arma-3/wiki/General)
