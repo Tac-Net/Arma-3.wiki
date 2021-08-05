@@ -34,7 +34,7 @@ myObjectList = [lots, of, objects];
 ```
 
 ## Player Arsenal
-Opens ACE Arsenal for yourself 
+Opens ACE Arsenal for yourself.
 ```sqf
 [player, player, true] call ace_arsenal_fnc_openBox;
 ```

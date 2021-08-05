@@ -3,8 +3,9 @@
 Distinction whether scripts contain files in this repository is indicated by ✅ or ⛔.
 # [Scripts](https://github.com/Tac-Net/Arma-3/wiki/Scripts)
 * [General](https://github.com/Tac-Net/Arma-3/wiki/General)
+  * [⛔ Add ACE Arsenal](https://github.com/Tac-Net/Arma-3/wiki/%E2%9B%94-Add-ACE-Arsenal)
+  * [⛔ Add ACE Spectate](https://github.com/Tac-Net/Arma-3/wiki/%E2%9B%94-Add-ACE-Spectate)
   * [✅ fillMedicalCrate.sqf](https://github.com/Tac-Net/Arma-3/wiki/%E2%9C%85-fillMedicalCrate.sqf)
-  * [⛔ Add Arsenal](https://github.com/Tac-Net/Arma-3/wiki/%E2%9B%94-Add-Arsenal)
 * [Lights](https://github.com/Tac-Net/Arma-3/wiki/Lights)
   * [✅ createLightpoint.sqf](https://github.com/Tac-Net/Arma-3/wiki/%E2%9C%85-createLightpoint.sqf)
 * [Movement](https://github.com/Tac-Net/Arma-3/wiki/Movement)
