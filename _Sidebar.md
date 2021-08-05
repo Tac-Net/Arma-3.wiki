@@ -5,7 +5,7 @@
   * [✅ fillMedicalCrate.sqf](https://github.com/Tac-Net/Arma-3/wiki/%E2%9C%85-fillMedicalCrate.sqf)
   * [⛔ Add Arsenal](https://github.com/Tac-Net/Arma-3/wiki/%E2%9B%94-Add-Arsenal)
 * [Lights](https://github.com/Tac-Net/Arma-3/wiki/Lights)
-  * [✅ createLightpoint.sqf]((https://github.com/Tac-Net/Arma-3/wiki/%E2%9C%85-createLightpoint.sqf))
+  * [✅ createLightpoint.sqf](https://github.com/Tac-Net/Arma-3/wiki/%E2%9C%85-createLightpoint.sqf)
 * [Movement](https://github.com/Tac-Net/Arma-3/wiki/Movement)
 * [Sounds](https://github.com/Tac-Net/Arma-3/wiki/Sounds)
 * [Vehicles](https://github.com/Tac-Net/Arma-3/wiki/Vehicles)
