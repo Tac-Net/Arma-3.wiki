@@ -1,6 +1,6 @@
 ![TacNet Logo](https://www.tactical-network.de/smf/gallery/1_09_01_14_10_52_32.png)
-## [Home](https://github.com/Tac-Net/Arma-3/wiki)
-### [Scripts](https://github.com/Tac-Net/Arma-3/wiki/Scripts)
+# [Home](https://github.com/Tac-Net/Arma-3/wiki)
+## [Scripts](https://github.com/Tac-Net/Arma-3/wiki/Scripts)
 * [General](https://github.com/Tac-Net/Arma-3/wiki/General)
   * [✅ fillMedicalCrate.sqf](https://github.com/Tac-Net/Arma-3/wiki/%E2%9C%85-fillMedicalCrate.sqf)
   * [⛔ Add Arsenal](https://github.com/Tac-Net/Arma-3/wiki/%E2%9B%94-Add-Arsenal)
