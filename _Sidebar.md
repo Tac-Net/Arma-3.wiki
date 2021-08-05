@@ -1,3 +1,4 @@
+![TacNet Logo](https://www.tactical-network.de/smf/gallery/1_09_01_14_10_52_32.png)
 # TacNet Wiki
 ## [Home](https://github.com/Tac-Net/Arma-3/wiki)
 ### [Scripts](https://github.com/Tac-Net/Arma-3/wiki/Scripts)
