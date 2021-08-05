@@ -3,6 +3,7 @@ Collection of Arma 3 scripts.
 * [General](https://github.com/Tac-Net/Arma-3/wiki/General)
   * [⛔ Add ACE Arsenal](https://github.com/Tac-Net/Arma-3/wiki/%E2%9B%94-Add-ACE-Arsenal)
   * [⛔ Add ACE Spectate](https://github.com/Tac-Net/Arma-3/wiki/%E2%9B%94-Add-ACE-Spectate)
+  * [⛔ Add Door Breach](https://github.com/Tac-Net/Arma-3/wiki/%E2%9B%94-Add-Door-Breach)
   * [✅ fillMedicalCrate.sqf](https://github.com/Tac-Net/Arma-3/wiki/%E2%9C%85-fillMedicalCrate.sqf)
 * [Lights](https://github.com/Tac-Net/Arma-3/wiki/Lights)
   * [✅ createLightpoint.sqf](https://github.com/Tac-Net/Arma-3/wiki/%E2%9C%85-createLightpoint.sqf)
