@@ -1,5 +1,6 @@
 ![TacNet Logo](https://www.tactical-network.de/smf/gallery/1_09_01_14_9_48_52.png)
 # Welcome to the TacNet Arma 3 Wiki!
+Distinction whether scripts contain files in this repository is indicated by ✅ or ⛔.
 # [Scripts](https://github.com/Tac-Net/Arma-3/wiki/Scripts)
 * [General](https://github.com/Tac-Net/Arma-3/wiki/General)
   * [✅ fillMedicalCrate.sqf](https://github.com/Tac-Net/Arma-3/wiki/%E2%9C%85-fillMedicalCrate.sqf)
